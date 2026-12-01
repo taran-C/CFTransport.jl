@@ -53,7 +53,7 @@ function wenojs(qmm::T,qm::T,qp::T) where T
     q1 = -qmm +3qm
     q2 = qm + qp
 
-    return T(1/2)*(w1*q1+w2*q2) / (w1+w2)
+    return T(1/2)*(w1*q1+w2*q2) / (w1+w2+floatmin(T))
 
 end
 
@@ -74,7 +74,7 @@ function wenoz(qmm::T,qm::T,qp::T) where T
     q1 = -qmm +3qm
     q2 = qm + qp
 
-    return T(1/2)*(w1*q1+w2*q2) / (w1+w2)
+    return T(1/2)*(w1*q1+w2*q2) / (w1+w2+floatmin(T))
 
 end
 

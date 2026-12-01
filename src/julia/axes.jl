@@ -46,6 +46,6 @@ Base.size(axes::Axes, location)::Tuple{Int64,Int64,Int64} = Tuple(size(d,l) for 
 @inline (::Type{L} where {L<:LOCATION})(a::Axis{EMPTY,T} where {T})=1
 
 # sugar coating for double loops
-Base.:*(a::UnitRange,b::UnitRange) = Iterators.product(a,b)
+#Base.:*(a::UnitRange,b::UnitRange) = Iterators.product(a,b)
 
 
